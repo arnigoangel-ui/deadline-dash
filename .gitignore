@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller (the .exe goes on the Releases page, not in the code)
+build/
+dist/
+*.spec
+release/
+
+# Made by the game on each computer
+/data/
+/screenshots/
+
+# Old sprites we don't use anymore
+assets/images/player_old/
+
+# Editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
